@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: quotes
-        image: kershteinguy/quotes-app:1
+        image: IMAGE_PLACEHOLDER 
         ports:
         - containerPort: 5000
         readinessProbe:
